@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Crumb Bakery - handmade bread, cakes and pastries, baked fresh every morning.">
+  <title>About - Sweet Crumb Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">Sweet<span>Crumb</span></a>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-sm" href="menu.html">Order for pickup</a>
+        </nav>
+      </div>
+    </header>
+<main>
+    <section class="section">
+      <div class="container narrow">
+        <h1 class="section-title">About the bakery</h1>
+        <p>Sweet Crumb started as a home oven and a sourdough starter kept in a jam jar. Today we bake
+        bread, cakes and pastries in small batches every morning, and everything is sold for pickup so it
+        reaches you while it is still warm.</p>
+        <p>This site was built as the Web Environment project: a Django shop with a product catalogue, a
+        cart and an order flow. This published version is the static front end - the same pages, the same
+        CSS, no database - so it can run on GitHub Pages.</p>
+        <div class="stat-grid">
+          <div class="card stat"><span>24h</span><p>sourdough fermentation</p></div>
+          <div class="card stat"><span>9</span><p>products on the menu</p></div>
+          <div class="card stat"><span>0</span><p>preservatives added</p></div>
+        </div>
+        <h2>What I learned</h2>
+        <p>Relative paths, lowercase file names and one stylesheet shared by every page. Those three habits
+        are why this site works the same way on my laptop and on a public address.</p>
+        <a class="btn" href="menu.html">See the menu</a>
+      </div>
+    </section>
+</main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Sweet Crumb Bakery</strong>
+          <p class="muted">Freshly baked every morning. Pickup only.</p>
+        </div>
+        <div class="muted small">
+          <p>Open daily 8:00 - 20:00</p>
+          <p>Pickup point: Bakery Lane studio, Jinhua</p>
+        </div>
+      </div>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
